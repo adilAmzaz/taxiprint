@@ -1,0 +1,49 @@
+{
+  "auto_print": false,
+  "printer": "",
+  "sumatra_path": "",
+  "data_dir": "data",
+  "group_minutes": 5,
+  "auto_print_delay": 15,
+  "print_defaults": {
+    "copies": 1,
+    "color": false,
+    "paper": "A3",
+    "duplex": "simplex",
+    "orientation": "auto",
+    "scale": "fit"
+  },
+  "prices": {
+    "black_white": {
+      "first_page": 0.5,
+      "other_page": 0.2
+    },
+    "color": {
+      "first_page": 0.5,
+      "other_page": 0.2
+    }
+  },
+  "receive": {
+    "gmail": true,
+    "whatsapp": true,
+    "pdf": true,
+    "images": true
+  },
+  "gmail": {
+    "enabled": true,
+    "poll_seconds": 20,
+    "min_image_px": 300,
+    "min_image_kb": 0
+  },
+  "whatsapp": {
+    "enabled": false,
+    "port": 8080,
+    "access_token": "",
+    "verify_token": "change-me",
+    "app_secret": ""
+  },
+  "watch_folder": {
+    "enabled": true,
+    "path": "data/drop_here"
+  }
+}

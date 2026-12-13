@@ -1,0 +1,10 @@
+PySide6>=6.6
+pymupdf>=1.24
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+pywin32>=306; sys_platform == "win32"
+pyinstaller>=6.0
+
+# SumatraPDF (Windows printing with options) is not a pip package.
+# Download the portable .exe into this project (no Windows install) with:
+#     python tools/get_sumatra.py
